@@ -12,10 +12,10 @@ Contribuciones aceptadas en [Home Assistant Core](https://github.com/home-assist
 
 | Laboratorio | Proceso demostrado |
 | --- | --- |
-| [Automatización comercial](labs/business-automation/) | Validación, deduplicación y asignación; ejemplo de n8n |
-| [Inteligencia comercial](labs/sales-intelligence/) | Consolidación CSV, rentabilidad y ejemplo de Power Query |
-| [Implementación CRM](labs/crm-implementation/) | Asignación de contactos y etapas comerciales |
-| [Soporte técnico](labs/technical-support/) | Diagnóstico HTTP y práctica local de WordPress |
+| [Automatización comercial](https://github.com/jslponcev-ui/business-automation-lab) | Validación, deduplicación y asignación; ejemplo de n8n |
+| [Inteligencia comercial](https://github.com/jslponcev-ui/sales-intelligence) | Consolidación CSV, rentabilidad y ejemplo de Power Query |
+| [Implementación CRM](https://github.com/jslponcev-ui/crm-implementation-lab) | Asignación de contactos y etapas comerciales |
+| [Soporte técnico](https://github.com/jslponcev-ui/technical-support-lab) | Diagnóstico HTTP y práctica local de WordPress |
 
 Son prototipos de práctica con datos sintéticos y asistencia de IA, no implementaciones para clientes. Los ejemplos de plataformas externas requieren validación práctica antes de afirmar su dominio.
 
