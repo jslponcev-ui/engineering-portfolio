@@ -17,7 +17,7 @@ I contribute to [Home Assistant Core](https://github.com/home-assistant/core), w
 | [CRM implementation](https://github.com/jslponcev-ui/crm-implementation-lab) | Lead routing and controlled pipeline transitions |
 | [Technical support](https://github.com/jslponcev-ui/technical-support-lab) | HTTP triage and optional local WordPress practice |
 
-These are AI-assisted practice prototypes using synthetic data, not client deployments. External platform examples require hands-on verification before claiming proficiency.
+These are AI-assisted practice projects using synthetic data, not client deployments. n8n, Chromium and WordPress/free Elementor integrations have CI evidence; HubSpot remains mocked and Power Query is not validated in Excel. [Evidence and interview practice](EVIDENCE.md).
 
 ## Open-source contribution record
 
