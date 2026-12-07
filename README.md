@@ -6,6 +6,8 @@ I contribute to [Home Assistant Core](https://github.com/home-assistant/core), w
 
 [Versión en español](README.es.md) · [All merged Home Assistant Core PRs](https://github.com/home-assistant/core/pulls?q=is%3Apr+is%3Amerged+author%3Ajslponcev-ui)
 
+**Recruiting:** [Role-specific evidence in one page](RECRUITER.md) · [Reproducible results and limitations](EVIDENCE.md)
+
 ## Applied business & support labs
 
 [Reproducible lab index](labs/README.md) · [Automated regression workflow](.github/workflows/portfolio-labs.yml)
