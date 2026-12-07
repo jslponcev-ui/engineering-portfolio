@@ -1,0 +1,21 @@
+name: Portfolio labs
+on:
+  push:
+    paths:
+      - 'labs/**'
+      - '.github/workflows/portfolio-labs.yml'
+  pull_request:
+    paths:
+      - 'labs/**'
+      - '.github/workflows/portfolio-labs.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python labs/test_labs.py -v
