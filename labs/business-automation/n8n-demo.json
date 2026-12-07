@@ -14,7 +14,7 @@
     },
     {
       "parameters": {
-        "jsCode": "const events = [{id:'A1',email:'demo@example.com',category:'sales'},{id:'A1',email:'demo@example.com',category:'sales'},{id:'A2',email:'invalid',category:'billing'}]; const seen = new Set(); return events.map(e => { const valid = typeof e.email === 'string' && /^[^\\\\s@]+@[^\\\\s@]+\\\\.[^\\\\s@]+$/.test(e.email) && ['sales','support','billing'].includes(e.category); if (!valid) return {json:{id:e.id,status:'rejected'}}; if(seen.has(e.id)) return {json:{id:e.id,status:'duplicate'}}; seen.add(e.id); return {json:{id:e.id,status:'pending_review',queue:e.category}}; });"
+        "jsCode": "const events = [{id:'A1',email:'demo@example.com',category:'sales'},{id:'A1',email:'demo@example.com',category:'sales'},{id:'A2',email:'invalid',category:'billing'}]; const seen = new Set(); return events.map(e => { const valid = typeof e.email === 'string' && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(e.email) && ['sales','support','billing'].includes(e.category); if (!valid) return {json:{id:e.id,status:'rejected'}}; if(seen.has(e.id)) return {json:{id:e.id,status:'duplicate'}}; seen.add(e.id); return {json:{id:e.id,status:'pending_review',queue:e.category}}; });"
       },
       "id": "22222222-2222-4222-8222-222222222222",
       "name": "Validate and route",
