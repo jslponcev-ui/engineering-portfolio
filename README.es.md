@@ -6,6 +6,8 @@ Contribuciones aceptadas en [Home Assistant Core](https://github.com/home-assist
 
 [English version](README.md) · [PR fusionados verificables](https://github.com/home-assistant/core/pulls?q=is%3Apr+is%3Amerged+author%3Ajslponcev-ui)
 
+**Selección de personal:** [Evidencia organizada por tipo de vacante](RECRUITER.md) · [Resultados reproducibles y limitaciones](EVIDENCE.md)
+
 ## Laboratorios de operaciones comerciales y soporte
 
 [Índice reproducible](labs/README.md) · [Pruebas automáticas](.github/workflows/portfolio-labs.yml)
