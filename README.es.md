@@ -17,7 +17,7 @@ Contribuciones aceptadas en [Home Assistant Core](https://github.com/home-assist
 | [Implementación CRM](https://github.com/jslponcev-ui/crm-implementation-lab) | Asignación de contactos y etapas comerciales |
 | [Soporte técnico](https://github.com/jslponcev-ui/technical-support-lab) | Diagnóstico HTTP y práctica local de WordPress |
 
-Son prototipos de práctica con datos sintéticos y asistencia de IA, no implementaciones para clientes. Los ejemplos de plataformas externas requieren validación práctica antes de afirmar su dominio.
+Son laboratorios de práctica con datos sintéticos y asistencia de IA, no implementaciones para clientes. n8n, Chromium y WordPress/Elementor gratuito cuentan con evidencia en CI; HubSpot sigue simulado y Power Query no se ha validado en Excel. [Evidencias y preparación para entrevistas](EVIDENCE.md).
 
 ## Once pull requests fusionados
 
