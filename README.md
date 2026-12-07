@@ -1,6 +1,6 @@
-# Python engineering | Open-source portfolio
+# Technical operations, integrations & automation | Portfolio
 
-**[jslponcev-ui](https://github.com/jslponcev-ui)** · Based in Peru · Interested in remote Python, integrations, backend and software quality roles.
+**[jslponcev-ui](https://github.com/jslponcev-ui)** · Based in Peru · Open to remote technical operations, integrations, support, reporting and automation roles.
 
 I contribute to [Home Assistant Core](https://github.com/home-assistant/core), working on reliability, asynchronous integrations, state handling, database-backed history and regression tests. This portfolio documents independently reviewable changes accepted upstream. It is **not** a claim of employment by Home Assistant or Nabu Casa.
 
@@ -8,10 +8,12 @@ I contribute to [Home Assistant Core](https://github.com/home-assistant/core), w
 
 ## Open-source contribution record
 
-**9 merged pull requests in Home Assistant Core**, individually linked below. Counts refer to PRs, not years of professional employment or a quantified production impact.
+**11 merged pull requests in Home Assistant Core**, individually linked below. Counts refer to PRs, not years of professional employment or a quantified production impact.
 
 | Area | Accepted change | Engineering focus |
 | --- | --- | --- |
+| Automation reload | [#189625](https://github.com/home-assistant/core/pull/189625): Prevent calling automations from cancelling their own reload | Lifecycle and cancellation handling |
+| OVO Energy | [#185557](https://github.com/home-assistant/core/pull/185557): Avoid redundant refresh when discovering sensors | Coordinator refresh and integration reliability |
 | Reolink playback proxy | [#186166](https://github.com/home-assistant/core/pull/186166): Preserve HTTP 503 responses | Forward `Retry-After` when present and cover recovery in regression tests |
 | Template state filter | [#188228](https://github.com/home-assistant/core/pull/188228): Evaluate `states` at render time | Prevent stale values and preserve dependency tracking with regression tests |
 | Recorder / Statistics | [#188407 — Fix statistics initialization selecting oldest history samples](https://github.com/home-assistant/core/pull/188407) | SQL query ordering, bounded history, cache behavior and regression coverage |
@@ -45,7 +47,7 @@ These contributions vary in scope: some fix runtime behavior, while #188224 impr
 
 ## Verification and representation
 
-All nine PRs are publicly marked merged in the linked upstream repository. Test counts and CI status are stated only where linked to a specific implementation. Other projects and unmerged work are intentionally excluded from the accepted-contributions table.
+All eleven PRs are publicly marked merged in the linked upstream repository. Test counts and CI status are stated only where linked to a specific implementation. Other projects and unmerged work are intentionally excluded from the accepted-contributions table.
 
 AI tools assisted the development workflow. The external evidence is the code, public review and test history—not a claim of unaided implementation. A candidate using this portfolio should be prepared to explain the underlying design and tests during an interview.
 
