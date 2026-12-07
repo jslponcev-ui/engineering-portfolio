@@ -6,6 +6,19 @@ Contribuciones aceptadas en [Home Assistant Core](https://github.com/home-assist
 
 [English version](README.md) · [PR fusionados verificables](https://github.com/home-assistant/core/pulls?q=is%3Apr+is%3Amerged+author%3Ajslponcev-ui)
 
+## Laboratorios de operaciones comerciales y soporte
+
+[Índice reproducible](labs/README.md) · [Pruebas automáticas](.github/workflows/portfolio-labs.yml)
+
+| Laboratorio | Proceso demostrado |
+| --- | --- |
+| [Automatización comercial](labs/business-automation/) | Validación, deduplicación y asignación; ejemplo de n8n |
+| [Inteligencia comercial](labs/sales-intelligence/) | Consolidación CSV, rentabilidad y ejemplo de Power Query |
+| [Implementación CRM](labs/crm-implementation/) | Asignación de contactos y etapas comerciales |
+| [Soporte técnico](labs/technical-support/) | Diagnóstico HTTP y práctica local de WordPress |
+
+Son prototipos de práctica con datos sintéticos y asistencia de IA, no implementaciones para clientes. Los ejemplos de plataformas externas requieren validación práctica antes de afirmar su dominio.
+
 ## Once pull requests fusionados
 
 | Área | Contribución aceptada | Habilidad técnica |
