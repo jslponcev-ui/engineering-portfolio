@@ -12,10 +12,10 @@ I contribute to [Home Assistant Core](https://github.com/home-assistant/core), w
 
 | Lab | Demonstrated workflow |
 | --- | --- |
-| [Business automation](labs/business-automation/) | Intake, validation, deduplication, routing; optional n8n example |
-| [Sales intelligence](labs/sales-intelligence/) | CSV consolidation, gross profit, margin, Power Query example |
-| [CRM implementation](labs/crm-implementation/) | Lead routing and controlled pipeline transitions |
-| [Technical support](labs/technical-support/) | HTTP triage and optional local WordPress practice |
+| [Business automation](https://github.com/jslponcev-ui/business-automation-lab) | Intake, validation, deduplication, routing; optional n8n example |
+| [Sales intelligence](https://github.com/jslponcev-ui/sales-intelligence) | CSV consolidation, gross profit, margin, Power Query example |
+| [CRM implementation](https://github.com/jslponcev-ui/crm-implementation-lab) | Lead routing and controlled pipeline transitions |
+| [Technical support](https://github.com/jslponcev-ui/technical-support-lab) | HTTP triage and optional local WordPress practice |
 
 These are AI-assisted practice prototypes using synthetic data, not client deployments. External platform examples require hands-on verification before claiming proficiency.
 
